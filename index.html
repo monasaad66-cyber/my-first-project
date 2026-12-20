@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mona Adib Saad, CPA | خبير محاسبة مجاز - Certified Public Accountant, Lebanon</title>
+<meta name="description" content="Mona Adib Saad, Certified Public Accountant (CPA), member of LACPA, Lebanon. External audit, internal controls, tax advisory, IFRS financial statements and business advisory.">
+<meta name="theme-color" content="#0a1a33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-900:#071225;
+  --navy-800:#0a1a33;
+  --navy-700:#10264a;
+  --navy-600:#183361;
+  --gold:#c9a24d;
+  --gold-light:#e3c57e;
+  --ivory:#f6f2e9;
+  --text:#dfe5f0;
+  --muted:#9aa8c2;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:'Inter','Cairo',system-ui,sans-serif;
+  background:var(--navy-800);
+  color:var(--text);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+.ar{font-family:'Cairo','Inter',sans-serif;direction:rtl}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;color:#fff;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,92%);margin-inline:auto}
+section{padding:92px 0}
+.eyebrow{
+  display:inline-block;color:var(--gold);letter-spacing:.18em;
+  font-size:.78rem;font-weight:600;text-transform:uppercase;margin-bottom:10px
+}
+.section-head{text-align:center;margin-bottom:54px}
+.section-head h2{font-size:clamp(2rem,4vw,2.9rem)}
+.section-head .ar{color:var(--gold-light);font-size:1.25rem;font-weight:600;margin-top:4px}
+.rule{width:64px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto 0}
+
+/* NAV */
+header{
+  position:fixed;inset:0 0 auto 0;z-index:50;
+  background:rgba(7,18,37,.88);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(201,162,77,.18)
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:#fff;letter-spacing:.02em}
+.brand span{color:var(--gold)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{font-size:.88rem;color:var(--muted);transition:color .2s;font-weight:500}
+nav a:hover{color:var(--gold-light)}
+.menu-btn{display:none;background:none;border:1px solid rgba(201,162,77,.5);color:var(--gold);
+  width:42px;height:42px;border-radius:8px;font-size:1.3rem;cursor:pointer}
+
+/* HERO */
+.hero{
+  min-height:100vh;display:flex;align-items:center;text-align:center;padding:140px 0 90px;
+  background:
+    radial-gradient(900px 500px at 80% -10%,rgba(201,162,77,.16),transparent 60%),
+    radial-gradient(700px 500px at 0% 100%,rgba(24,51,97,.8),transparent 60%),
+    linear-gradient(180deg,var(--navy-900),var(--navy-800));
+}
+.badge{
+  display:inline-block;border:1px solid rgba(201,162,77,.55);color:var(--gold-light);
+  padding:6px 18px;border-radius:999px;font-size:.78rem;letter-spacing:.14em;
+  text-transform:uppercase;margin-bottom:28px
+}
+.hero h1{font-size:clamp(2.8rem,8vw,5.2rem);font-weight:700}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .title-ar{font-size:clamp(1.4rem,3.4vw,2.1rem);color:var(--gold-light);font-weight:700;margin:8px 0 6px}
+.hero .title-en{color:var(--muted);letter-spacing:.06em;font-size:1rem}
+.tagline{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:clamp(1.3rem,3vw,1.9rem);color:var(--ivory);margin:34px auto 38px;max-width:680px
+}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:14px 32px;border-radius:999px;font-weight:600;font-size:.92rem;
+  transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none;font-family:inherit
+}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy-900)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(201,162,77,.3)}
+.btn-line{border:1px solid var(--gold);color:var(--gold-light);background:transparent}
+.btn-line:hover{background:rgba(201,162,77,.1)}
+
+/* ABOUT */
+.about{background:var(--navy-700)}
+.about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.about p{margin-bottom:16px;color:var(--text)}
+.about .ar-p{color:var(--gold-light);font-size:1.08rem;margin-top:22px;line-height:2}
+.standards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.stat{
+  background:var(--navy-800);border:1px solid rgba(201,162,77,.25);
+  border-radius:var(--radius);padding:26px 18px;text-align:center
+}
+.stat b{display:block;font-family:'Cormorant Garamond',serif;font-size:2.1rem;color:var(--gold)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* SERVICES */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:linear-gradient(160deg,var(--navy-700),var(--navy-800));
+  border:1px solid rgba(201,162,77,.18);border-radius:var(--radius);
+  padding:34px 28px;transition:transform .25s,border-color .25s,box-shadow .25s
+}
+.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.icon{
+  width:50px;height:50px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(201,162,77,.12);color:var(--gold);font-size:1.5rem;margin-bottom:20px
+}
+.card h3{font-size:1.4rem;margin-bottom:4px}
+.card .ar{color:var(--gold-light);font-size:.98rem;font-weight:600;margin-bottom:12px}
+.card p{color:var(--muted);font-size:.92rem}
+
+/* WHY */
+.why{background:var(--navy-700)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why-item{text-align:center;padding:30px 20px;border-top:2px solid var(--gold);background:var(--navy-800);border-radius:0 0 var(--radius) var(--radius)}
+.why-item .icon{margin:0 auto 18px}
+.why-item h3{font-size:1.25rem}
+.why-item .ar{color:var(--gold-light);font-weight:600;font-size:.95rem;margin:2px 0 10px}
+.why-item p{color:var(--muted);font-size:.88rem}
+
+/* CREDENTIALS */
+.creds{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:980px;margin-inline:auto}
+.cred{
+  border:1px solid rgba(201,162,77,.35);border-radius:var(--radius);padding:34px 26px;text-align:center;
+  background:radial-gradient(circle at 50% 0,rgba(201,162,77,.1),transparent 70%)
+}
+.seal{
+  width:64px;height:64px;margin:0 auto 18px;border-radius:50%;border:2px solid var(--gold);
+  display:grid;place-items:center;color:var(--gold);font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.05rem
+}
+.cred h3{font-size:1.35rem;margin-bottom:4px}
+.cred .ar{color:var(--gold-light);font-weight:600;font-size:.95rem;margin-bottom:8px}
+.cred p{color:var(--muted);font-size:.88rem}
+
+/* CONTACT */
+.contact{background:var(--navy-700)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+.info-item{display:flex;gap:16px;align-items:flex-start;margin-bottom:26px}
+.info-item .icon{flex:none;margin:0;width:46px;height:46px;font-size:1.2rem}
+.info-item small{display:block;color:var(--muted);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.info-item a{color:#fff;font-weight:500}
+.info-item a:hover{color:var(--gold-light)}
+form{background:var(--navy-800);border:1px solid rgba(201,162,77,.25);border-radius:var(--radius);padding:34px}
+label{display:block;font-size:.82rem;color:var(--muted);margin-bottom:6px;letter-spacing:.04em}
+input,textarea{
+  width:100%;background:var(--navy-700);border:1px solid rgba(154,168,194,.25);color:#fff;
+  padding:13px 15px;border-radius:10px;font-family:inherit;font-size:.95rem;margin-bottom:18px;
+  transition:border-color .2s,box-shadow .2s
+}
+input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,77,.18)}
+textarea{resize:vertical;min-height:130px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#formNote{margin-top:14px;font-size:.88rem;color:var(--gold-light);min-height:1.2em}
+
+/* FOOTER */
+footer{background:var(--navy-900);border-top:1px solid rgba(201,162,77,.25);padding:34px 0;text-align:center;color:var(--muted);font-size:.9rem}
+footer b{color:var(--gold-light);font-weight:500}
+
+/* RESPONSIVE */
+@media (max-width:960px){
+  .cards,.why-grid{grid-template-columns:repeat(2,1fr)}
+  .creds{grid-template-columns:1fr}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  section{padding:68px 0}
+  .menu-btn{display:block}
+  nav ul{
+    position:absolute;top:68px;inset-inline:0;flex-direction:column;gap:0;
+    background:var(--navy-900);border-bottom:1px solid rgba(201,162,77,.25);
+    max-height:0;overflow:hidden;transition:max-height .3s
+  }
+  nav ul.open{max-height:380px}
+  nav li a{display:block;padding:15px 5%}
+  .cards,.why-grid,.row{grid-template-columns:1fr}
+  form{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="brand">Mona Adib Saad<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav aria-label="Main navigation">
+      <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Me</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <span class="badge">LACPA Member &nbsp;•&nbsp; Lebanon</span>
+    <h1>Mona Adib Saad<em>,</em> CPA</h1>
+    <p class="title-ar ar" lang="ar">خبير محاسبة مجاز</p>
+    <p class="title-en">Certified Public Accountant</p>
+    <p class="tagline">“Trust, Accuracy, Transparency in Every Audit”</p>
+    <div class="btns">
+      <a href="#contact" class="btn btn-gold">Get in Touch</a>
+      <a href="#services" class="btn btn-line">Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">About Me</span>
+      <h2>Professional Integrity, Proven Experience</h2>
+      <p class="ar" lang="ar">نبذة عني</p>
+      <div class="rule"></div>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>I am an experienced Certified Public Accountant and a member of the Lebanese Association of Certified Public Accountants (LACPA). My practice is built on rigorous professional judgment and a clear commitment to the highest standards of the profession.</p>
+        <p>I am committed to international standards, namely <strong>IFRS</strong>, <strong>ISA</strong> and the <strong>Code of Ethics</strong>, so that every engagement delivers reliable, transparent and decision-useful results for clients and stakeholders.</p>
+        <p class="ar-p ar" lang="ar">خبيرة محاسبة مجازة وعضو في جمعية المحاسبين القانونيين اللبنانيين، ملتزمة بالمعايير الدولية للتقارير المالية (IFRS) ومعايير التدقيق الدولية (ISA) ومدونة قواعد السلوك المهني.</p>
+      </div>
+      <div class="standards">
+        <div class="stat"><b>IFRS</b><span>Financial Reporting</span></div>
+        <div class="stat"><b>ISA</b><span>Auditing Standards</span></div>
+        <div class="stat"><b>LACPA</b><span>Licensed Member</span></div>
+        <div class="stat"><b>Ethics</b><span>Code of Conduct</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">What I Do</span>
+      <h2>Professional Services</h2>
+      <p class="ar" lang="ar">خدماتنا</p>
+      <div class="rule"></div>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">⚖</div>
+        <h3>External Audit / Statutory Audit</h3>
+        <p class="ar" lang="ar">التدقيق الخارجي والقانوني</p>
+        <p>Independent audits of financial statements in accordance with ISA, giving stakeholders confidence in reported results.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🛡</div>
+        <h3>Internal Audit &amp; Internal Controls</h3>
+        <p class="ar" lang="ar">التدقيق الداخلي والرقابة الداخلية</p>
+        <p>Evaluation and strengthening of internal control systems, risk exposure and operational processes.</p>
+      </article>
+      <article class="card">
+        <div class="icon">📑</div>
+        <h3>Tax Advisory &amp; Compliance - Lebanese Taxation</h3>
+        <p class="ar" lang="ar">الاستشارات والامتثال الضريبي - الضرائب اللبنانية</p>
+        <p>Guidance and compliance support under Lebanese tax legislation, for individuals and companies.</p>
+      </article>
+      <article class="card">
+        <div class="icon">📊</div>
+        <h3>Financial Statements Preparation - IFRS</h3>
+        <p class="ar" lang="ar">إعداد البيانات المالية - IFRS</p>
+        <p>Preparation of complete, accurate financial statements in line with International Financial Reporting Standards.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🗂</div>
+        <h3>Accounting Advisory &amp; Bookkeeping Supervision</h3>
+        <p class="ar" lang="ar">الاستشارات المحاسبية والإشراف على مسك الدفاتر</p>
+        <p>Review and oversight of accounting records and policies to keep your books accurate and audit-ready.</p>
+      </article>
+      <article class="card">
+        <div class="icon">📈</div>
+        <h3>Business Advisory</h3>
+        <p class="ar" lang="ar">الاستشارات التجارية</p>
+        <p>Practical, financially grounded advice to support planning, performance and sustainable growth.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why Choose Me</span>
+      <h2>Standards You Can Rely On</h2>
+      <p class="ar" lang="ar">لماذا تختارني</p>
+      <div class="rule"></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="icon">✔</div>
+        <h3>LACPA Licensed</h3>
+        <p class="ar" lang="ar">مرخصة من الجمعية</p>
+        <p>A recognized, licensed professional member of LACPA.</p>
+      </div>
+      <div class="why-item">
+        <div class="icon">⚖</div>
+        <h3>Independence &amp; Ethics</h3>
+        <p class="ar" lang="ar">الاستقلالية والأخلاقيات</p>
+        <p>Objective judgment guided by the profession's Code of Ethics.</p>
+      </div>
+      <div class="why-item">
+        <div class="icon">🌐</div>
+        <h3>IFRS &amp; ISA Compliant</h3>
+        <p class="ar" lang="ar">الالتزام بمعايير IFRS و ISA</p>
+        <p>Work performed to international reporting and auditing standards.</p>
+      </div>
+      <div class="why-item">
+        <div class="icon">🔒</div>
+        <h3>Confidentiality</h3>
+        <p class="ar" lang="ar">السرية</p>
+        <p>Client information is handled with strict professional discretion.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section id="credentials">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Credentials</span>
+      <h2>Licensed &amp; Recognized</h2>
+      <p class="ar" lang="ar">المؤهلات والاعتمادات</p>
+      <div class="rule"></div>
+    </div>
+    <div class="creds">
+      <div class="cred">
+        <div class="seal">CPA</div>
+        <h3>LACPA Member</h3>
+        <p class="ar" lang="ar">عضو جمعية المحاسبين القانونيين اللبنانيين</p>
+        <p>Lebanese Association of Certified Public Accountants</p>
+      </div>
+      <div class="cred">
+        <div class="seal">364</div>
+        <h3>Law No. 364/1994</h3>
+        <p class="ar" lang="ar">مرخصة بموجب القانون رقم ٣٦٤/١٩٩٤</p>
+        <p>Licensed to practice in Lebanon under Law No. 364/1994</p>
+      </div>
+      <div class="cred">
+        <div class="seal">IFAC</div>
+        <h3>IFAC Standards</h3>
+        <p class="ar" lang="ar">معايير الاتحاد الدولي للمحاسبين</p>
+        <p>Practice aligned with standards of the International Federation of Accountants</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's Work Together</h2>
+      <p class="ar" lang="ar">تواصل معنا</p>
+      <div class="rule"></div>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="info-item">
+          <div class="icon">✉</div>
+          <div><small>Email</small><a href="mailto:your-email@example.com" id="emailLink">your-email@example.com</a></div>
+        </div>
+        <div class="info-item">
+          <div class="icon">in</div>
+          <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">linkedin.com/in/your-profile</a></div>
+        </div>
+        <div class="info-item">
+          <div class="icon">⚖</div>
+          <div><small>Credentials</small><span>CPA &bull; LACPA Member &bull; Law No. 364/1994</span></div>
+        </div>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="row">
+          <div><label for="name">Full Name / الاسم</label><input id="name" name="name" type="text" required autocomplete="name"></div>
+          <div><label for="email">Email / البريد الإلكتروني</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <label for="subject">Subject / الموضوع</label>
+        <input id="subject" name="subject" type="text" required>
+        <label for="message">Message / الرسالة</label>
+        <textarea id="message" name="message" required></textarea>
+        <button class="btn btn-gold" type="submit">Send Message</button>
+        <p id="formNote" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Mona Adib Saad - CPA | <b>LACPA Member</b></p>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('menu');
+  btn.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Contact form: opens the visitor's email app addressed to the email below.
+  // Replace CONTACT_EMAIL (and the mailto link above) with the real address.
+  const CONTACT_EMAIL = 'your-email@example.com';
+  const form = document.getElementById('contactForm');
+  const note = document.getElementById('formNote');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const name = d.get('name').trim(), email = d.get('email').trim();
+    const subject = d.get('subject').trim(), message = d.get('message').trim();
+    if (!name || !email || !subject || !message || !form.email.checkValidity()) {
+      note.textContent = 'Please complete all fields with a valid email. / يرجى تعبئة جميع الحقول.';
+      return;
+    }
+    const body = message + '\n\n— ' + name + ' (' + email + ')';
+    window.location.href = 'mailto:' + CONTACT_EMAIL +
+      '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    note.textContent = 'Opening your email app… / جارٍ فتح تطبيق البريد.';
+  });
+</script>
+</body>
+</html>
